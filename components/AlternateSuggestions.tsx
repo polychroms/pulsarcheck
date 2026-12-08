@@ -344,9 +344,9 @@ export function AlternateSuggestions({
             <div
               key={alt}
               onClick={() => onSelectSuggestion(alt)}
-              className={`group relative flex items-center gap-2 px-3 py-1.5 rounded-2xl border cursor-pointer transition-all duration-150 ${
+              className={`group relative flex items-center gap-2 px-3 py-1.5 rounded-2xl border cursor-pointer transition-colors duration-150 ${
                 hasChecked && isAvail
-                  ? "bg-emerald-500/15 border-emerald-500/45 hover:border-emerald-400 text-slate-900 dark:text-white backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]"
+                  ? "bg-emerald-500/15 border-emerald-500/45 hover:border-emerald-400 text-slate-900 dark:text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]"
                   : "liquid-surface hover:border-indigo-400 text-slate-800 dark:text-slate-100"
               }`}
             >

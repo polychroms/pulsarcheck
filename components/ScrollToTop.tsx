@@ -9,19 +9,25 @@ export function ScrollToTop() {
   const isPhone = useIsPhone();
 
   useEffect(() => {
+    let rafId = 0;
+    const updateVisibility = () => {
+      rafId = 0;
+      const shouldShow = window.scrollY > 320;
+      setIsVisible((prev) => (prev === shouldShow ? prev : shouldShow));
+    };
+
     const toggleVisibility = () => {
-      if (window.scrollY > 320) {
-        setIsVisible(true);
-      } else {
-        setIsVisible(false);
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(updateVisibility);
       }
     };
 
     window.addEventListener("scroll", toggleVisibility, { passive: true });
-    toggleVisibility();
+    updateVisibility();
 
     return () => {
       window.removeEventListener("scroll", toggleVisibility);
+      if (rafId) window.cancelAnimationFrame(rafId);
     };
   }, []);
 

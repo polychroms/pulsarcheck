@@ -810,7 +810,7 @@ function HomeContent() {
                 <span className="text-base sm:text-xl font-extrabold tracking-tight theme-gradient-title truncate">
                   PulsarCheck
                 </span>
-                <span className="hidden md:inline-flex text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-400/30 backdrop-blur-md">
+                <span className="hidden md:inline-flex text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-400/30">
                   {t("launchSuite")}
                 </span>
               </div>
@@ -946,7 +946,7 @@ function HomeContent() {
                       setSearchTerm(item);
                       executeCheck(item);
                     }}
-                    className={`px-3 py-1 rounded-xl text-xs font-mono font-medium transition-all ${
+                    className={`px-3 py-1 rounded-xl text-xs font-mono font-medium transition-colors ${
                       activeBrand === item
                         ? "bg-indigo-600 text-white font-bold liquid-btn border border-indigo-400"
                         : "liquid-pill border text-slate-700 dark:text-slate-200 hover:border-[var(--accent)]"
@@ -1211,7 +1211,7 @@ function HomeContent() {
             {/* Founder Feature Highlights Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="p-5 rounded-3xl border liquid-glass-interactive space-y-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 text-indigo-600 dark:text-indigo-300 flex items-center justify-center backdrop-blur-md">
+                <div className="w-10 h-10 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 text-indigo-600 dark:text-indigo-300 flex items-center justify-center">
                   <Globe className="w-5 h-5" />
                 </div>
                 <h3 className="font-extrabold text-sm text-slate-900 dark:text-white">
@@ -1223,7 +1223,7 @@ function HomeContent() {
               </div>
 
               <div className="p-5 rounded-3xl border liquid-glass-interactive space-y-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-600 dark:text-emerald-300 flex items-center justify-center backdrop-blur-md">
+                <div className="w-10 h-10 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-600 dark:text-emerald-300 flex items-center justify-center">
                   <Users className="w-5 h-5" />
                 </div>
                 <h3 className="font-extrabold text-sm text-slate-900 dark:text-white">
@@ -1235,7 +1235,7 @@ function HomeContent() {
               </div>
 
               <div className="p-5 rounded-3xl border liquid-glass-interactive space-y-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-amber-500/15 border border-amber-400/30 text-amber-600 dark:text-amber-300 flex items-center justify-center backdrop-blur-md">
+                <div className="w-10 h-10 rounded-2xl bg-amber-500/15 border border-amber-400/30 text-amber-600 dark:text-amber-300 flex items-center justify-center">
                   <Scale className="w-5 h-5" />
                 </div>
                 <h3 className="font-extrabold text-sm text-slate-900 dark:text-white">
@@ -1247,7 +1247,7 @@ function HomeContent() {
               </div>
 
               <div className="p-5 rounded-3xl border liquid-glass-interactive space-y-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-purple-500/15 border border-purple-400/30 text-purple-600 dark:text-purple-300 flex items-center justify-center backdrop-blur-md">
+                <div className="w-10 h-10 rounded-2xl bg-purple-500/15 border border-purple-400/30 text-purple-600 dark:text-purple-300 flex items-center justify-center">
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <h3 className="font-extrabold text-sm text-slate-900 dark:text-white">

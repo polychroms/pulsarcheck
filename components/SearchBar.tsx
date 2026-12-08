@@ -69,7 +69,7 @@ export function SearchBar({
   return (
     <div className="w-full max-w-3xl mx-auto space-y-3">
       <div className="relative group">
-        <div className="flex items-center rounded-3xl liquid-glass border transition-all duration-300 p-1.5 pl-3.5 sm:p-2 sm:pl-5 focus-within:border-[var(--accent)] focus-within:shadow-[0_0_32px_-8px_var(--accent-border)]">
+        <div className="flex items-center rounded-3xl liquid-glass-chrome border transition-[border-color,box-shadow] duration-200 p-1.5 pl-3.5 sm:p-2 sm:pl-5 focus-within:border-[var(--accent)] focus-within:shadow-[0_0_28px_-8px_var(--accent-border)]">
           <div className="text-slate-400 mr-2 sm:mr-3 flex-shrink-0">
             {isLoading ? (
               <Loader2 className="w-4 h-4 sm:w-5 sm:h-5 animate-spin text-indigo-500" />

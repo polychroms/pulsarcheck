@@ -286,7 +286,7 @@ function OffersContent() {
               <span className="text-base font-extrabold theme-gradient-title">
                 PulsarCheck
               </span>
-              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-400/30 backdrop-blur-md">
+              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-400/30">
                 {t("registrarDeals")}
               </span>
             </div>

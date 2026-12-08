@@ -276,7 +276,7 @@ export function StatsOverview({
         </div>
 
         {/* Phone 4-Chip Filter Strip (All, Avail, Taken, Other) */}
-        <div className="grid grid-cols-4 gap-1 p-1 rounded-2xl border liquid-track text-center w-full backdrop-blur-md">
+        <div className="grid grid-cols-4 gap-1 p-1 rounded-2xl border liquid-track text-center w-full">
           <button
             type="button"
             onClick={() => onSelectStatusFilter("all")}
@@ -479,7 +479,7 @@ export function StatsOverview({
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3.5">
               <div
-                className={`w-14 h-14 rounded-2xl flex flex-col items-center justify-center font-black border flex-shrink-0 backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] ${
+                className={`w-14 h-14 rounded-2xl flex flex-col items-center justify-center font-black border flex-shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] ${
                   brandScore >= 75 && trademarkRisk !== "High"
                     ? "bg-emerald-500/15 border-emerald-400/50 text-emerald-700 dark:text-emerald-300"
                     : brandScore >= 45 && trademarkRisk !== "High"
@@ -637,7 +637,7 @@ export function StatsOverview({
 
         <button
           onClick={() => onSelectStatusFilter("available")}
-          className={`flex flex-col p-3.5 sm:p-4 rounded-3xl border text-left transition-all backdrop-blur-xl shadow-[inset_0_1px_0_rgba(255,255,255,0.28)] hover:-translate-y-0.5 ${
+          className={`flex flex-col p-3.5 sm:p-4 rounded-3xl border text-left transition-transform duration-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)] hover:-translate-y-0.5 ${
             statusFilter === "available"
               ? "bg-emerald-500/20 border-emerald-400/70 ring-2 ring-emerald-400/50"
               : "bg-emerald-500/10 hover:bg-emerald-500/15 border-emerald-500/30"
@@ -659,7 +659,7 @@ export function StatsOverview({
 
         <button
           onClick={() => onSelectStatusFilter("taken")}
-          className={`flex flex-col p-3.5 sm:p-4 rounded-3xl border text-left transition-all backdrop-blur-xl shadow-[inset_0_1px_0_rgba(255,255,255,0.24)] hover:-translate-y-0.5 ${
+          className={`flex flex-col p-3.5 sm:p-4 rounded-3xl border text-left transition-transform duration-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.24)] hover:-translate-y-0.5 ${
             statusFilter === "taken"
               ? "bg-rose-500/20 border-rose-400/70 ring-2 ring-rose-400/50"
               : "bg-rose-500/10 hover:bg-rose-500/15 border-rose-500/30"
