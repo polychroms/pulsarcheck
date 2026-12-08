@@ -131,7 +131,7 @@ export function ThemeToggle() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-3 py-1.5 rounded-xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 hover:border-indigo-400 dark:hover:border-slate-700 text-slate-700 dark:text-slate-200 transition-all shadow-2xs hover:shadow-xs group"
+        className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-2xl border liquid-pill hover:border-indigo-400 text-slate-700 dark:text-slate-200 transition-all group active:scale-95"
         title="Choose your theme"
         aria-label="Theme selector"
         aria-expanded={isOpen}
@@ -140,7 +140,7 @@ export function ThemeToggle() {
 
         {/* Color swatch dot */}
         <span
-          className="w-2.5 h-2.5 rounded-full shadow-2xs border border-white/20"
+          className="w-2.5 h-2.5 rounded-full shadow-2xs border border-white/30"
           style={{ backgroundColor: currentTheme.colors.accent }}
         />
 
@@ -153,7 +153,7 @@ export function ThemeToggle() {
 
       {/* Themes Dropdown Popover */}
       {isOpen && (
-        <div className="absolute right-0 top-full mt-2 w-80 sm:w-88 rounded-3xl border-2 border-slate-300 dark:border-slate-700/80 bg-white dark:bg-slate-900/95 shadow-2xl p-3 z-50 animate-fadeIn backdrop-blur-md">
+        <div className="absolute right-0 top-full mt-2 w-72 sm:w-88 rounded-3xl border liquid-glass-elevated p-3 z-50 animate-fadeIn">
           <div className="flex items-center justify-between px-2 pt-1 pb-2 border-b border-slate-200 dark:border-slate-800 mb-2">
             <div className="flex items-center gap-1.5">
               <Sparkles className="w-4 h-4 text-indigo-500" />

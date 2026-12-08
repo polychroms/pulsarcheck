@@ -40,9 +40,9 @@ export function ScrollToTop() {
       onClick={scrollToTop}
       className={`fixed ${
         isPhone
-          ? "bottom-16 right-3 w-10 h-10 shadow-md"
-          : "bottom-20 right-5 w-11 h-11 shadow-xl hover:scale-110"
-      } z-40 rounded-full flex items-center justify-center bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-2 border-indigo-500/40 hover:border-indigo-600 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-950/80 active:scale-90 transition-all duration-200 animate-fadeIn group`}
+          ? "bottom-16 right-3 w-10 h-10"
+          : "bottom-20 right-5 w-11 h-11 hover:scale-110"
+      } z-40 rounded-full flex items-center justify-center liquid-glass-elevated border text-indigo-600 dark:text-indigo-400 hover:border-[var(--accent)] active:scale-90 transition-all duration-200 animate-fadeIn group`}
       aria-label="Scroll to top"
       title="Scroll to top"
     >

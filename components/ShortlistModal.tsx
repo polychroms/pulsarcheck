@@ -91,11 +91,11 @@ export function ShortlistModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex flex-col justify-end sm:justify-center sm:items-center p-0 sm:p-6 bg-slate-950/75 backdrop-blur-xs animate-fadeIn"
+      className="fixed inset-0 z-50 flex flex-col justify-end sm:justify-center sm:items-center p-0 sm:p-6 bg-slate-950/60 backdrop-blur-md animate-fadeIn"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl rounded-t-3xl sm:rounded-3xl border-t-2 sm:border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xl p-4 sm:p-8 space-y-4 sm:space-y-6 max-h-[92vh] overflow-y-auto modal-sheet"
+        className="relative w-full max-w-4xl rounded-t-3xl sm:rounded-3xl border liquid-glass-elevated p-4 sm:p-8 space-y-4 sm:space-y-6 max-h-[92vh] overflow-y-auto modal-sheet"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="sm:hidden w-10 h-1 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto -mt-1 mb-2 flex-shrink-0" />

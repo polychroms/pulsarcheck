@@ -38,7 +38,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${sansFont.variable} ${monoFont.variable} dark overflow-x-hidden`} suppressHydrationWarning>
-      <body className="min-h-screen w-full max-w-full overflow-x-hidden bg-slate-50 dark:bg-[#090d16] text-slate-900 dark:text-slate-100 font-sans antialiased transition-colors duration-200">
+      <body className="relative min-h-screen w-full max-w-full overflow-x-hidden bg-[var(--background)] text-slate-900 dark:text-slate-100 font-sans antialiased transition-colors duration-200">
+        <div className="liquid-backdrop" aria-hidden="true">
+          <div className="liquid-orb liquid-orb-1" />
+          <div className="liquid-orb liquid-orb-2" />
+          <div className="liquid-orb liquid-orb-3" />
+          <div className="liquid-mesh" />
+        </div>
         {children}
         <FeedbackWidget />
         <UniversalTruncateExpander />

@@ -65,7 +65,7 @@ export function ResultCard({
 
   const renderIcon = () => {
     return (
-      <div className={`${isPhone ? "w-8 h-8 rounded-lg p-1.5" : "w-10 h-10 rounded-xl p-2"} bg-slate-100/90 dark:bg-slate-800/90 border border-slate-200/60 dark:border-slate-700/60 flex items-center justify-center flex-shrink-0 shadow-2xs`}>
+      <div className={`${isPhone ? "w-8 h-8 rounded-xl p-1.5" : "w-10 h-10 rounded-2xl p-2"} liquid-surface border flex items-center justify-center flex-shrink-0`}>
         <PlatformLogo platform={result.platform} className={isPhone ? "w-4 h-4" : "w-5 h-5"} />
       </div>
     );
@@ -192,9 +192,9 @@ export function ResultCard({
     <div
       className={`group relative flex flex-col justify-between ${
         isPhone
-          ? "rounded-xl p-3 border-2 shadow-2xs"
-          : "rounded-2xl p-4 sm:p-5 border-2 shadow-xs hover:shadow-md"
-      } border-slate-300/80 hover:border-indigo-400 dark:border-slate-800/90 dark:hover:border-slate-700 bg-white dark:bg-slate-900/90 transition-all duration-200`}
+          ? "rounded-2xl p-3 border"
+          : "rounded-3xl p-4 sm:p-5 border"
+      } liquid-glass-interactive`}
     >
       <div>
         <div className={`flex items-start justify-between gap-2.5 ${isPhone ? "mb-2" : "mb-3"}`}>
@@ -245,8 +245,8 @@ export function ResultCard({
                 domainName.split(".")[0] || ""
               )}`}
               className={`w-full inline-flex items-center justify-center gap-1.5 ${
-                isPhone ? "py-1.5 px-2.5 text-xs rounded-lg" : "py-2 px-3 text-xs rounded-xl"
-              } bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold shadow-xs hover:shadow transition-all group/btn`}
+                isPhone ? "py-1.5 px-2.5 text-xs rounded-xl" : "py-2 px-3 text-xs rounded-2xl"
+              } bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 liquid-btn text-white font-semibold transition-all group/btn`}
             >
               <Tag className="w-3.5 h-3.5" />
               <span>{t("viewOffersAndDeals")}</span>
@@ -254,7 +254,7 @@ export function ResultCard({
             </Link>
 
             {/* Direct 1-Click Registrar Buttons (Filtered by verified TLD support) */}
-            <div className="pt-1.5 border-t border-slate-100 dark:border-slate-800/80">
+            <div className="pt-1.5 border-t border-slate-200/40 dark:border-white/10">
               <div className="grid grid-cols-3 gap-1">
                 {supportedRegistrars.length > 0 ? (
                   supportedRegistrars.slice(0, 6).map((reg) => (
@@ -263,7 +263,7 @@ export function ResultCard({
                       href={reg.getSearchUrl(domainName)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-1 px-1.5 py-1 rounded-lg text-[10px] font-semibold bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700/60 transition-colors truncate"
+                      className="inline-flex items-center justify-center gap-1 px-1.5 py-1 rounded-xl text-[10px] font-semibold liquid-surface border hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-300 text-slate-700 dark:text-slate-200 transition-colors truncate"
                       title={`Register ${domainName} directly on ${reg.name} (Verified .${domainTld} provider)`}
                     >
                       <span>{reg.logoEmoji}</span>
@@ -277,7 +277,7 @@ export function ResultCard({
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="col-span-3 inline-flex items-center justify-center gap-1 px-2 py-1 rounded-lg text-[10px] font-semibold bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700/60 transition-colors"
+                    className="col-span-3 inline-flex items-center justify-center gap-1 px-2 py-1 rounded-xl text-[10px] font-semibold liquid-surface border hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-300 text-slate-700 dark:text-slate-200 transition-colors"
                   >
                     <span>🏷️</span>
                     <span>{t("searchOnNamecheap")}</span>
@@ -291,8 +291,8 @@ export function ResultCard({
         {isTakenDomain && (
           <div
             className={`${
-              isPhone ? "mt-2 p-2 rounded-lg text-[10.5px]" : "mt-2.5 p-2 rounded-xl text-[11px]"
-            } bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800/80 space-y-1`}
+              isPhone ? "mt-2 p-2 rounded-xl text-[10.5px]" : "mt-2.5 p-2.5 rounded-2xl text-[11px]"
+            } liquid-surface border space-y-1`}
           >
             {isWhoisLoading ? (
               <div className="space-y-1.5 py-0.5 animate-pulse">
@@ -392,10 +392,10 @@ export function ResultCard({
               type="button"
               onClick={() => onOpenHostDetails(domainName)}
               className={`w-full inline-flex items-center justify-center gap-1.5 ${
-                isPhone ? "py-1.5 px-2.5 text-xs rounded-lg" : "py-1.5 px-3 text-xs rounded-xl"
-              } bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 active:bg-slate-950 text-white font-semibold shadow-xs hover:shadow transition-all group/btn border border-slate-700/50`}
+                isPhone ? "py-1.5 px-2.5 text-xs rounded-xl" : "py-1.5 px-3 text-xs rounded-2xl"
+              } liquid-surface hover:border-[var(--accent)] text-slate-800 dark:text-white font-semibold transition-all group/btn border`}
             >
-              <Server className="w-3.5 h-3.5 text-indigo-400" />
+              <Server className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400" />
               <span>{t("whoisExpiryHostInfo")}</span>
               <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform text-slate-400" />
             </button>
@@ -406,7 +406,7 @@ export function ResultCard({
       <div
         className={`${
           isPhone ? "mt-2.5 pt-2" : "mt-4 pt-3"
-        } border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400`}
+        } border-t border-slate-200/40 dark:border-white/10 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400`}
       >
         <div className="flex items-center gap-2">
           {result.latencyMs !== undefined && (

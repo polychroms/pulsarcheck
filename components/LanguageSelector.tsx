@@ -35,7 +35,7 @@ export function LanguageSelector({ className = "" }: { className?: string }) {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold shadow-2xs transition-all hover:scale-105 active:scale-95"
+        className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl border liquid-pill hover:border-indigo-400 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-all hover:scale-105 active:scale-95"
         title={t("selectLanguage")}
       >
         <span className="text-sm leading-none">{currentOption.flag}</span>
@@ -44,7 +44,7 @@ export function LanguageSelector({ className = "" }: { className?: string }) {
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-64 max-h-[420px] overflow-y-auto rounded-2xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl shadow-indigo-500/10 z-50 p-2 animate-fadeIn divide-y divide-slate-100 dark:divide-slate-800/80">
+        <div className="absolute right-0 mt-2 w-64 max-h-[420px] overflow-y-auto rounded-3xl border liquid-glass-elevated z-50 p-2 animate-fadeIn divide-y divide-slate-200/40 dark:divide-white/10">
           <div className="px-2 py-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1 flex items-center justify-between">
             <div className="flex items-center gap-1.5">
               <Globe className="w-3.5 h-3.5 text-indigo-500" />

@@ -99,9 +99,9 @@ export function TrademarkSection({
   return (
     <section className="space-y-4">
       {/* Section Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200/50 dark:border-white/10 pb-3">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-amber-50 dark:bg-amber-950/70 border border-amber-200/70 dark:border-amber-800/70 flex items-center justify-center text-amber-600 dark:text-amber-400 shadow-2xs">
+          <div className="w-8 h-8 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-600 dark:text-amber-400 backdrop-blur-md">
             <Scale className="w-4 h-4" />
           </div>
           <div>
@@ -122,7 +122,7 @@ export function TrademarkSection({
 
       {/* Loading State */}
       {isLoading && !trademarkData && (
-        <div className="rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 p-8 flex flex-col items-center justify-center text-center space-y-3 shadow-xs">
+        <div className="rounded-3xl border liquid-glass p-8 flex flex-col items-center justify-center text-center space-y-3">
           <Loader2 className="w-7 h-7 animate-spin text-indigo-500" />
           <div className="space-y-1">
             <h4 className="font-bold text-sm text-slate-800 dark:text-slate-200">
@@ -137,7 +137,7 @@ export function TrademarkSection({
 
       {/* Results */}
       {(!isLoading || Boolean(trademarkData)) && trademarkData && (
-        <div className="rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 p-5 sm:p-6 space-y-6 shadow-xs">
+        <div className="rounded-3xl border liquid-glass p-5 sm:p-6 space-y-6">
           {/* Verified Ownership State or Risk Banner */}
           {isOwned ? (
             <div className="p-4 sm:p-5 rounded-2xl border-2 bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-800 text-emerald-950 dark:text-emerald-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-2xs">
@@ -271,7 +271,7 @@ export function TrademarkSection({
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-600 bg-slate-50/70 dark:bg-slate-800/40 hover:bg-white dark:hover:bg-slate-800 transition-all flex flex-col justify-between gap-2"
+                    className="group p-3.5 rounded-2xl border liquid-surface hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-2 hover:-translate-y-0.5"
                   >
                     <div className="space-y-1">
                       <div className="flex items-center justify-between gap-2">
@@ -354,7 +354,7 @@ export function TrademarkSection({
                     href={dir.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group p-3 rounded-2xl border-2 border-slate-200 dark:border-slate-800 hover:border-indigo-500 dark:hover:border-indigo-500 bg-white dark:bg-slate-900 hover:shadow-sm transition-all flex flex-col justify-between gap-2"
+                    className="group p-3 rounded-2xl border liquid-surface hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-2 hover:-translate-y-0.5"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-1 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 mb-1">
@@ -432,7 +432,7 @@ export function TrademarkSection({
                   href={store.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group p-3 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-indigo-500 dark:hover:border-indigo-500 bg-slate-50/60 dark:bg-slate-800/30 hover:bg-white dark:hover:bg-slate-800 transition-all flex flex-col justify-between gap-1.5"
+                  className="group p-3 rounded-2xl border liquid-surface hover:border-[var(--accent)] transition-all flex flex-col justify-between gap-1.5 hover:-translate-y-0.5"
                 >
                   <div className="flex items-center justify-between gap-1 text-[10px] font-bold text-indigo-600 dark:text-indigo-400">
                     <span>{store.badge}</span>

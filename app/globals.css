@@ -9,179 +9,267 @@ body {
 }
 
 :root {
-  --background: #f8fafc;
+  --background: #eef3fb;
   --foreground: #0f172a;
   --text-muted: #475569;
-  --card-bg: #ffffff;
-  --card-border: #cbd5e1;
-  --card-hover-border: #4f46e5;
-  --surface-bg: #f1f5f9;
-  --surface-border: #e2e8f0;
+  --card-bg: rgba(255, 255, 255, 0.56);
+  --card-border: rgba(255, 255, 255, 0.82);
+  --card-hover-border: rgba(79, 70, 229, 0.48);
+  --surface-bg: rgba(255, 255, 255, 0.42);
+  --surface-border: rgba(148, 163, 184, 0.28);
   --accent: #4f46e5;
   --accent-hover: #4338ca;
-  --accent-light: #eef2ff;
-  --accent-border: #c7d2fe;
+  --accent-light: rgba(99, 102, 241, 0.14);
+  --accent-border: rgba(99, 102, 241, 0.34);
   --accent-text: #4338ca;
-  --gradient-title: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #6366f1 100%);
-  --gradient-logo: linear-gradient(135deg, #4f46e5, #6366f1);
-  --gradient-banner: linear-gradient(135deg, #eef2ff 0%, #ffffff 60%, #f5f3ff 100%);
-  --input-bg: #f8fafc;
-  --input-border: #cbd5e1;
+  --gradient-title: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #0284c7 100%);
+  --gradient-logo: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  --gradient-banner: linear-gradient(135deg, rgba(255, 255, 255, 0.68) 0%, rgba(238, 242, 255, 0.52) 55%, rgba(224, 242, 254, 0.58) 100%);
+  --input-bg: rgba(255, 255, 255, 0.55);
+  --input-border: rgba(255, 255, 255, 0.8);
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.78);
+  --glass-surface: rgba(248, 250, 252, 0.52);
+  --glass-border: rgba(255, 255, 255, 0.82);
+  --glass-outline: rgba(148, 163, 184, 0.24);
+  --glass-highlight: rgba(255, 255, 255, 0.96);
+  --glass-shadow: 0 12px 36px -10px rgba(30, 41, 59, 0.12), 0 2px 8px -2px rgba(30, 41, 59, 0.06);
+  --glass-header-bg: rgba(248, 251, 255, 0.62);
+  --orb-1: rgba(99, 102, 241, 0.28);
+  --orb-2: rgba(56, 189, 248, 0.26);
+  --orb-3: rgba(168, 85, 247, 0.18);
 }
 
 /* 1. Midnight Stellar (Classic Deep Indigo / Sapphire) */
 [data-theme="midnight"],
 .dark:not([data-theme]) {
-  --background: #090d16;
+  --background: #060a14;
   --foreground: #f8fafc;
   --text-muted: #94a3b8;
-  --card-bg: #0f172a;
-  --card-border: #1e293b;
-  --card-hover-border: #6366f1;
-  --surface-bg: #162035;
-  --surface-border: #28354d;
+  --card-bg: rgba(15, 23, 42, 0.52);
+  --card-border: rgba(255, 255, 255, 0.14);
+  --card-hover-border: rgba(129, 140, 248, 0.52);
+  --surface-bg: rgba(30, 41, 59, 0.44);
+  --surface-border: rgba(255, 255, 255, 0.11);
   --accent: #6366f1;
   --accent-hover: #4f46e5;
-  --accent-light: rgba(99, 102, 241, 0.16);
-  --accent-border: rgba(99, 102, 241, 0.38);
-  --accent-text: #818cf8;
-  --gradient-title: linear-gradient(135deg, #a5b4fc 0%, #6366f1 50%, #38bdf8 100%);
-  --gradient-logo: linear-gradient(135deg, #6366f1, #4f46e5);
-  --gradient-banner: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(15, 23, 42, 0.9) 60%, rgba(56, 189, 248, 0.08) 100%);
-  --input-bg: #10192e;
-  --input-border: #1e293b;
+  --accent-light: rgba(99, 102, 241, 0.18);
+  --accent-border: rgba(129, 140, 248, 0.36);
+  --accent-text: #a5b4fc;
+  --gradient-title: linear-gradient(135deg, #e0e7ff 0%, #818cf8 48%, #38bdf8 100%);
+  --gradient-logo: linear-gradient(135deg, #6366f1, #0ea5e9);
+  --gradient-banner: linear-gradient(135deg, rgba(99, 102, 241, 0.16) 0%, rgba(15, 23, 42, 0.58) 55%, rgba(56, 189, 248, 0.12) 100%);
+  --input-bg: rgba(15, 23, 42, 0.48);
+  --input-border: rgba(255, 255, 255, 0.14);
+  --glass-bg: rgba(15, 23, 42, 0.52);
+  --glass-bg-elevated: rgba(15, 23, 42, 0.78);
+  --glass-surface: rgba(30, 41, 59, 0.44);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-outline: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.24);
+  --glass-shadow: 0 18px 42px -12px rgba(2, 6, 23, 0.65), 0 2px 10px -2px rgba(2, 6, 23, 0.35);
+  --glass-header-bg: rgba(9, 13, 24, 0.56);
+  --orb-1: rgba(99, 102, 241, 0.32);
+  --orb-2: rgba(14, 165, 233, 0.24);
+  --orb-3: rgba(139, 92, 246, 0.2);
 }
 
 /* 2. Cozy Lavender (Astral Twilight / Royal Violet / Wisteria) */
 [data-theme="lavender"] {
-  --background: #100d1c;
+  --background: #0c0918;
   --foreground: #f5f3ff;
   --text-muted: #c4b5fd;
-  --card-bg: #181329;
-  --card-border: #2d224d;
-  --card-hover-border: #a855f7;
-  --surface-bg: #211a38;
-  --surface-border: #3e2f69;
+  --card-bg: rgba(26, 20, 46, 0.54);
+  --card-border: rgba(233, 213, 255, 0.16);
+  --card-hover-border: rgba(192, 132, 252, 0.55);
+  --surface-bg: rgba(38, 28, 66, 0.45);
+  --surface-border: rgba(233, 213, 255, 0.12);
   --accent: #a855f7;
   --accent-hover: #9333ea;
-  --accent-light: rgba(168, 85, 247, 0.16);
-  --accent-border: rgba(168, 85, 247, 0.38);
-  --accent-text: #c084fc;
-  --gradient-title: linear-gradient(135deg, #e9d5ff 0%, #c084fc 45%, #f472b6 100%);
-  --gradient-logo: linear-gradient(135deg, #a855f7, #7c3aed);
-  --gradient-banner: linear-gradient(135deg, rgba(168, 85, 247, 0.18) 0%, rgba(24, 19, 41, 0.92) 60%, rgba(244, 114, 182, 0.12) 100%);
-  --input-bg: #1c1530;
-  --input-border: #36285c;
+  --accent-light: rgba(168, 85, 247, 0.18);
+  --accent-border: rgba(192, 132, 252, 0.38);
+  --accent-text: #d8b4fe;
+  --gradient-title: linear-gradient(135deg, #f3e8ff 0%, #c084fc 45%, #f472b6 100%);
+  --gradient-logo: linear-gradient(135deg, #a855f7, #ec4899);
+  --gradient-banner: linear-gradient(135deg, rgba(168, 85, 247, 0.18) 0%, rgba(24, 19, 41, 0.58) 60%, rgba(244, 114, 182, 0.14) 100%);
+  --input-bg: rgba(28, 21, 48, 0.48);
+  --input-border: rgba(233, 213, 255, 0.15);
+  --glass-bg: rgba(26, 20, 46, 0.54);
+  --glass-bg-elevated: rgba(26, 20, 46, 0.8);
+  --glass-surface: rgba(38, 28, 66, 0.45);
+  --glass-border: rgba(233, 213, 255, 0.17);
+  --glass-outline: rgba(233, 213, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.24);
+  --glass-shadow: 0 18px 42px -12px rgba(10, 5, 24, 0.68), 0 2px 10px -2px rgba(10, 5, 24, 0.35);
+  --glass-header-bg: rgba(14, 10, 26, 0.56);
+  --orb-1: rgba(168, 85, 247, 0.34);
+  --orb-2: rgba(244, 114, 182, 0.24);
+  --orb-3: rgba(99, 102, 241, 0.22);
 }
 
 /* 3. Rosé Pine (Bloom / Rose / Blush / Lo-Fi Sunset) */
 [data-theme="rose"] {
-  --background: #150f14;
+  --background: #120b12;
   --foreground: #fff1f2;
   --text-muted: #fda4af;
-  --card-bg: #1f141f;
-  --card-border: #3b213c;
-  --card-hover-border: #f43f5e;
-  --surface-bg: #2a1b2a;
-  --surface-border: #4e2a50;
+  --card-bg: rgba(34, 20, 34, 0.54);
+  --card-border: rgba(255, 228, 230, 0.16);
+  --card-hover-border: rgba(251, 113, 133, 0.55);
+  --surface-bg: rgba(48, 27, 48, 0.45);
+  --surface-border: rgba(255, 228, 230, 0.12);
   --accent: #f43f5e;
   --accent-hover: #e11d48;
-  --accent-light: rgba(244, 63, 94, 0.16);
-  --accent-border: rgba(244, 63, 94, 0.38);
-  --accent-text: #fb7185;
+  --accent-light: rgba(244, 63, 94, 0.18);
+  --accent-border: rgba(251, 113, 133, 0.38);
+  --accent-text: #fda4af;
   --gradient-title: linear-gradient(135deg, #ffe4e6 0%, #fb7185 45%, #fb923c 100%);
-  --gradient-logo: linear-gradient(135deg, #f43f5e, #e11d48);
-  --gradient-banner: linear-gradient(135deg, rgba(244, 63, 94, 0.18) 0%, rgba(31, 20, 31, 0.92) 60%, rgba(251, 146, 60, 0.12) 100%);
-  --input-bg: #231524;
-  --input-border: #472449;
+  --gradient-logo: linear-gradient(135deg, #f43f5e, #fb923c);
+  --gradient-banner: linear-gradient(135deg, rgba(244, 63, 94, 0.18) 0%, rgba(31, 20, 31, 0.58) 60%, rgba(251, 146, 60, 0.14) 100%);
+  --input-bg: rgba(35, 21, 36, 0.48);
+  --input-border: rgba(255, 228, 230, 0.15);
+  --glass-bg: rgba(34, 20, 34, 0.54);
+  --glass-bg-elevated: rgba(34, 20, 34, 0.8);
+  --glass-surface: rgba(48, 27, 48, 0.45);
+  --glass-border: rgba(255, 228, 230, 0.17);
+  --glass-outline: rgba(255, 228, 230, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.24);
+  --glass-shadow: 0 18px 42px -12px rgba(15, 5, 12, 0.68), 0 2px 10px -2px rgba(15, 5, 12, 0.35);
+  --glass-header-bg: rgba(20, 12, 19, 0.56);
+  --orb-1: rgba(244, 63, 94, 0.32);
+  --orb-2: rgba(251, 146, 60, 0.22);
+  --orb-3: rgba(192, 132, 252, 0.18);
 }
 
 /* 4. Matcha Sanctuary (Forest / Bamboo Sage / Deep Pine) */
 [data-theme="forest"] {
-  --background: #09130f;
+  --background: #06100c;
   --foreground: #f0fdf4;
   --text-muted: #86efac;
-  --card-bg: #101e18;
-  --card-border: #1c382b;
-  --card-hover-border: #10b981;
-  --surface-bg: #162921;
-  --surface-border: #284d3c;
+  --card-bg: rgba(14, 30, 24, 0.54);
+  --card-border: rgba(209, 250, 229, 0.15);
+  --card-hover-border: rgba(52, 211, 153, 0.52);
+  --surface-bg: rgba(21, 44, 35, 0.45);
+  --surface-border: rgba(209, 250, 229, 0.11);
   --accent: #10b981;
   --accent-hover: #059669;
-  --accent-light: rgba(16, 185, 129, 0.16);
-  --accent-border: rgba(16, 185, 129, 0.38);
-  --accent-text: #34d399;
-  --gradient-title: linear-gradient(135deg, #a7f3d0 0%, #34d399 45%, #14b8a6 100%);
-  --gradient-logo: linear-gradient(135deg, #10b981, #059669);
-  --gradient-banner: linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(16, 30, 24, 0.92) 60%, rgba(20, 184, 166, 0.12) 100%);
-  --input-bg: #12211a;
-  --input-border: #214234;
+  --accent-light: rgba(16, 185, 129, 0.18);
+  --accent-border: rgba(52, 211, 153, 0.38);
+  --accent-text: #6ee7b7;
+  --gradient-title: linear-gradient(135deg, #d1fae5 0%, #34d399 45%, #2dd4bf 100%);
+  --gradient-logo: linear-gradient(135deg, #10b981, #14b8a6);
+  --gradient-banner: linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(16, 30, 24, 0.58) 60%, rgba(20, 184, 166, 0.14) 100%);
+  --input-bg: rgba(18, 33, 26, 0.48);
+  --input-border: rgba(209, 250, 229, 0.15);
+  --glass-bg: rgba(14, 30, 24, 0.54);
+  --glass-bg-elevated: rgba(14, 30, 24, 0.8);
+  --glass-surface: rgba(21, 44, 35, 0.45);
+  --glass-border: rgba(209, 250, 229, 0.16);
+  --glass-outline: rgba(209, 250, 229, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --glass-shadow: 0 18px 42px -12px rgba(2, 12, 8, 0.68), 0 2px 10px -2px rgba(2, 12, 8, 0.35);
+  --glass-header-bg: rgba(8, 18, 14, 0.56);
+  --orb-1: rgba(16, 185, 129, 0.3);
+  --orb-2: rgba(20, 184, 166, 0.24);
+  --orb-3: rgba(56, 189, 248, 0.16);
 }
 
 /* 5. Nordic Frost (Glacier / Polar Aurora / Arctic Fjord) */
 [data-theme="nord"] {
-  --background: #09121a;
+  --background: #060f18;
   --foreground: #f0f9ff;
   --text-muted: #7dd3fc;
-  --card-bg: #0f1b26;
-  --card-border: #1b3247;
-  --card-hover-border: #06b6d4;
-  --surface-bg: #152535;
-  --surface-border: #254562;
+  --card-bg: rgba(14, 28, 42, 0.52);
+  --card-border: rgba(224, 242, 254, 0.16);
+  --card-hover-border: rgba(56, 189, 248, 0.55);
+  --surface-bg: rgba(21, 41, 60, 0.45);
+  --surface-border: rgba(224, 242, 254, 0.12);
   --accent: #06b6d4;
   --accent-hover: #0891b2;
-  --accent-light: rgba(6, 182, 212, 0.16);
-  --accent-border: rgba(6, 182, 212, 0.38);
-  --accent-text: #38bdf8;
-  --gradient-title: linear-gradient(135deg, #bae6fd 0%, #38bdf8 45%, #6366f1 100%);
-  --gradient-logo: linear-gradient(135deg, #06b6d4, #0284c7);
-  --gradient-banner: linear-gradient(135deg, rgba(6, 182, 212, 0.18) 0%, rgba(15, 27, 38, 0.92) 60%, rgba(99, 102, 241, 0.12) 100%);
-  --input-bg: #11202e;
-  --input-border: #203c55;
+  --accent-light: rgba(6, 182, 212, 0.18);
+  --accent-border: rgba(56, 189, 248, 0.38);
+  --accent-text: #7dd3fc;
+  --gradient-title: linear-gradient(135deg, #e0f2fe 0%, #38bdf8 45%, #818cf8 100%);
+  --gradient-logo: linear-gradient(135deg, #06b6d4, #3b82f6);
+  --gradient-banner: linear-gradient(135deg, rgba(6, 182, 212, 0.18) 0%, rgba(15, 27, 38, 0.58) 60%, rgba(99, 102, 241, 0.14) 100%);
+  --input-bg: rgba(17, 32, 46, 0.48);
+  --input-border: rgba(224, 242, 254, 0.15);
+  --glass-bg: rgba(14, 28, 42, 0.52);
+  --glass-bg-elevated: rgba(14, 28, 42, 0.8);
+  --glass-surface: rgba(21, 41, 60, 0.45);
+  --glass-border: rgba(224, 242, 254, 0.17);
+  --glass-outline: rgba(224, 242, 254, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.25);
+  --glass-shadow: 0 18px 42px -12px rgba(2, 10, 20, 0.68), 0 2px 10px -2px rgba(2, 10, 20, 0.35);
+  --glass-header-bg: rgba(8, 17, 26, 0.56);
+  --orb-1: rgba(6, 182, 212, 0.32);
+  --orb-2: rgba(59, 130, 246, 0.24);
+  --orb-3: rgba(103, 232, 249, 0.18);
 }
 
 /* 6. Tokyo Cyber (Synthwave / Neon Magenta / Ultraviolet) */
 [data-theme="cyber"] {
-  --background: #080210;
+  --background: #06010d;
   --foreground: #fdf4ff;
   --text-muted: #f0abfc;
-  --card-bg: #120622;
-  --card-border: #2d0f50;
-  --card-hover-border: #ec4899;
-  --surface-bg: #1a0931;
-  --surface-border: #421676;
+  --card-bg: rgba(20, 8, 38, 0.54);
+  --card-border: rgba(245, 208, 254, 0.16);
+  --card-hover-border: rgba(244, 114, 182, 0.58);
+  --surface-bg: rgba(32, 12, 58, 0.45);
+  --surface-border: rgba(245, 208, 254, 0.12);
   --accent: #ec4899;
   --accent-hover: #db2777;
-  --accent-light: rgba(236, 72, 153, 0.18);
-  --accent-border: rgba(236, 72, 153, 0.42);
-  --accent-text: #f472b6;
-  --gradient-title: linear-gradient(135deg, #fbcfe8 0%, #f472b6 40%, #a855f7 100%);
+  --accent-light: rgba(236, 72, 153, 0.2);
+  --accent-border: rgba(244, 114, 182, 0.42);
+  --accent-text: #f9a8d4;
+  --gradient-title: linear-gradient(135deg, #fae8ff 0%, #f472b6 40%, #a855f7 100%);
   --gradient-logo: linear-gradient(135deg, #ec4899, #8b5cf6);
-  --gradient-banner: linear-gradient(135deg, rgba(236, 72, 153, 0.2) 0%, rgba(18, 6, 34, 0.92) 60%, rgba(168, 85, 247, 0.14) 100%);
-  --input-bg: #16082b;
-  --input-border: #3b1469;
+  --gradient-banner: linear-gradient(135deg, rgba(236, 72, 153, 0.2) 0%, rgba(18, 6, 34, 0.58) 60%, rgba(168, 85, 247, 0.16) 100%);
+  --input-bg: rgba(22, 8, 43, 0.5);
+  --input-border: rgba(245, 208, 254, 0.16);
+  --glass-bg: rgba(20, 8, 38, 0.54);
+  --glass-bg-elevated: rgba(20, 8, 38, 0.8);
+  --glass-surface: rgba(32, 12, 58, 0.45);
+  --glass-border: rgba(245, 208, 254, 0.17);
+  --glass-outline: rgba(245, 208, 254, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.25);
+  --glass-shadow: 0 18px 42px -12px rgba(6, 0, 16, 0.72), 0 2px 10px -2px rgba(6, 0, 16, 0.4);
+  --glass-header-bg: rgba(10, 3, 20, 0.58);
+  --orb-1: rgba(236, 72, 153, 0.34);
+  --orb-2: rgba(139, 92, 246, 0.28);
+  --orb-3: rgba(56, 189, 248, 0.18);
 }
 
-/* 7. Clean Daylight (Warm Paper / Crisp Sapphire) */
+/* 7. Clean Daylight (Pearlescent Studio Frosted Glass) */
 [data-theme="daylight"] {
-  --background: #f8fafc;
+  --background: #eef3fb;
   --foreground: #0f172a;
   --text-muted: #475569;
-  --card-bg: #ffffff;
-  --card-border: #cbd5e1;
-  --card-hover-border: #4f46e5;
-  --surface-bg: #f1f5f9;
-  --surface-border: #e2e8f0;
+  --card-bg: rgba(255, 255, 255, 0.58);
+  --card-border: rgba(255, 255, 255, 0.84);
+  --card-hover-border: rgba(79, 70, 229, 0.48);
+  --surface-bg: rgba(255, 255, 255, 0.42);
+  --surface-border: rgba(148, 163, 184, 0.26);
   --accent: #4f46e5;
   --accent-hover: #4338ca;
-  --accent-light: #eef2ff;
-  --accent-border: #c7d2fe;
+  --accent-light: rgba(99, 102, 241, 0.14);
+  --accent-border: rgba(99, 102, 241, 0.34);
   --accent-text: #4338ca;
-  --gradient-title: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #6366f1 100%);
-  --gradient-logo: linear-gradient(135deg, #4f46e5, #6366f1);
-  --gradient-banner: linear-gradient(135deg, #eef2ff 0%, #ffffff 60%, #f5f3ff 100%);
-  --input-bg: #f8fafc;
-  --input-border: #cbd5e1;
+  --gradient-title: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #0284c7 100%);
+  --gradient-logo: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  --gradient-banner: linear-gradient(135deg, rgba(255, 255, 255, 0.68) 0%, rgba(238, 242, 255, 0.52) 55%, rgba(224, 242, 254, 0.58) 100%);
+  --input-bg: rgba(255, 255, 255, 0.58);
+  --input-border: rgba(255, 255, 255, 0.82);
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.82);
+  --glass-surface: rgba(248, 250, 252, 0.54);
+  --glass-border: rgba(255, 255, 255, 0.84);
+  --glass-outline: rgba(148, 163, 184, 0.22);
+  --glass-highlight: rgba(255, 255, 255, 0.96);
+  --glass-shadow: 0 12px 36px -10px rgba(30, 41, 59, 0.12), 0 2px 8px -2px rgba(30, 41, 59, 0.06);
+  --glass-header-bg: rgba(248, 251, 255, 0.62);
+  --orb-1: rgba(99, 102, 241, 0.28);
+  --orb-2: rgba(56, 189, 248, 0.26);
+  --orb-3: rgba(168, 85, 247, 0.18);
 }
 
 body {
@@ -189,6 +277,89 @@ body {
   color: var(--foreground) !important;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* ==========================================================================
+   AMBIENT LIQUID DEPTH BACKDROP (Animated aurora light pools behind glass)
+   ========================================================================== */
+.liquid-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--background);
+}
+
+.liquid-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  will-change: transform;
+  opacity: 0.92;
+  transition: background 0.5s ease;
+}
+
+.liquid-orb-1 {
+  top: -14%;
+  left: -8%;
+  width: min(58vw, 680px);
+  height: min(58vw, 680px);
+  background: radial-gradient(circle at 35% 35%, var(--orb-1), transparent 70%);
+  animation: liquidDriftA 22s ease-in-out infinite alternate;
+}
+
+.liquid-orb-2 {
+  top: 22%;
+  right: -12%;
+  width: min(52vw, 620px);
+  height: min(52vw, 620px);
+  background: radial-gradient(circle at 60% 40%, var(--orb-2), transparent 70%);
+  animation: liquidDriftB 28s ease-in-out infinite alternate;
+}
+
+.liquid-orb-3 {
+  bottom: -18%;
+  left: 24%;
+  width: min(60vw, 700px);
+  height: min(52vw, 600px);
+  background: radial-gradient(circle at 50% 50%, var(--orb-3), transparent 72%);
+  animation: liquidDriftC 32s ease-in-out infinite alternate;
+}
+
+.liquid-mesh {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.06), transparent 55%),
+    linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.08) 100%);
+}
+
+[data-theme="daylight"] .liquid-mesh {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.7), transparent 60%),
+    linear-gradient(to bottom, transparent 0%, rgba(148, 163, 184, 0.08) 100%);
+}
+
+@keyframes liquidDriftA {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(6vw, 5vh, 0) scale(1.1); }
+}
+
+@keyframes liquidDriftB {
+  0% { transform: translate3d(0, 0, 0) scale(1.04); }
+  100% { transform: translate3d(-6vw, 7vh, 0) scale(0.95); }
+}
+
+@keyframes liquidDriftC {
+  0% { transform: translate3d(0, 0, 0) scale(0.98); }
+  100% { transform: translate3d(5vw, -6vh, 0) scale(1.08); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-orb {
+    animation: none !important;
+  }
 }
 
 /* ==========================================================================
@@ -277,6 +448,7 @@ body {
 .theme-ai-box {
   background-color: var(--accent-light) !important;
   border-color: var(--accent-border) !important;
+  box-shadow: inset 0 1px 0 0 var(--glass-highlight);
 }
 
 .theme-ai-divider {
@@ -331,8 +503,9 @@ select:focus {
   color: var(--accent) !important;
 }
 
-/* 6. Cards & Containers (Dark Mode) */
+/* 6. Liquid Glass Cards & Containers (Dark + Daylight) */
 .dark .bg-slate-900,
+.dark .bg-slate-900\/95,
 .dark .bg-slate-900\/90,
 .dark .bg-slate-900\/80,
 .dark .bg-slate-900\/70,
@@ -347,7 +520,9 @@ select:focus {
 .dark .bg-slate-800\/80,
 .dark .bg-slate-800\/70,
 .dark .bg-slate-800\/60,
-.dark .bg-slate-800\/50 {
+.dark .bg-slate-800\/50,
+.dark .bg-slate-800\/40,
+.dark .bg-slate-800\/30 {
   background-color: var(--surface-bg) !important;
 }
 
@@ -375,6 +550,119 @@ select:focus {
   background-color: var(--surface-bg) !important;
 }
 
+/* 6b. Authentic Liquid Glass Optical Materials */
+@layer components {
+  .liquid-glass {
+    background: var(--glass-bg) !important;
+    background-image: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.02) 42%,
+      rgba(255, 255, 255, 0) 68%,
+      rgba(255, 255, 255, 0.04) 100%
+    ) !important;
+    border-color: var(--glass-border);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    box-shadow:
+      inset 0 1px 0 0 var(--glass-highlight),
+      inset 0 -1px 0 0 var(--glass-outline),
+      var(--glass-shadow);
+  }
+
+  .liquid-glass-interactive {
+    background: var(--glass-bg) !important;
+    background-image: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.02) 42%,
+      rgba(255, 255, 255, 0) 68%,
+      rgba(255, 255, 255, 0.04) 100%
+    ) !important;
+    border-color: var(--glass-border);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    box-shadow:
+      inset 0 1px 0 0 var(--glass-highlight),
+      inset 0 -1px 0 0 var(--glass-outline),
+      var(--glass-shadow);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.22s ease,
+      box-shadow 0.22s ease,
+      background-color 0.22s ease;
+  }
+
+  .liquid-glass-interactive:hover {
+    border-color: var(--card-hover-border);
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.36),
+      inset 0 0 24px -12px var(--accent-light),
+      0 20px 44px -14px rgba(2, 6, 23, 0.45);
+  }
+
+  .liquid-glass-elevated {
+    background: var(--glass-bg-elevated) !important;
+    background-image: linear-gradient(
+      155deg,
+      rgba(255, 255, 255, 0.12) 0%,
+      rgba(255, 255, 255, 0.02) 48%,
+      rgba(255, 255, 255, 0.05) 100%
+    ) !important;
+    border-color: var(--glass-border);
+    backdrop-filter: blur(30px) saturate(200%);
+    -webkit-backdrop-filter: blur(30px) saturate(200%);
+    box-shadow:
+      inset 0 1px 0 0 var(--glass-highlight),
+      inset 0 -1px 0 0 var(--glass-outline),
+      0 24px 64px -16px rgba(2, 6, 23, 0.55);
+  }
+
+  .liquid-surface {
+    background: var(--glass-surface) !important;
+    border-color: var(--surface-border);
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+  }
+
+  .liquid-track {
+    background: rgba(15, 23, 42, 0.06) !important;
+    border-color: rgba(148, 163, 184, 0.25);
+    box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.08);
+  }
+
+  .liquid-btn {
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0) 55%,
+      rgba(0, 0, 0, 0.08) 100%
+    );
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.42),
+      0 8px 20px -6px var(--accent-border);
+  }
+
+  .liquid-pill {
+    background: var(--glass-bg) !important;
+    border-color: var(--glass-border);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    box-shadow:
+      inset 0 1px 0 0 var(--glass-highlight),
+      0 4px 14px -4px rgba(2, 6, 23, 0.2);
+  }
+}
+
+[data-theme="daylight"] .liquid-surface {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.85);
+}
+
+.dark .liquid-track {
+  background: rgba(2, 6, 23, 0.42) !important;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
 /* 7. Dedicated Theme Gradient Classes */
 .theme-gradient-title {
   background-image: var(--gradient-title) !important;
@@ -385,11 +673,17 @@ select:focus {
 
 .theme-gradient-logo {
   background-image: var(--gradient-logo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 6px 18px -4px var(--accent-border);
 }
 
 .theme-banner-box {
   background-image: var(--gradient-banner) !important;
-  border-color: var(--accent-border) !important;
+  border-color: var(--glass-border) !important;
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    var(--glass-shadow);
 }
 
 /* Eliminate browser default white outline / focus ring on all textboxes */
@@ -410,17 +704,24 @@ select:focus-visible {
   box-shadow: none;
 }
 
-/* Glassmorphism helpers */
+/* Liquid Glass Navbar & Footer Chrome */
 .glassmorphism {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--glass-header-bg) !important;
+  backdrop-filter: blur(26px) saturate(195%);
+  -webkit-backdrop-filter: blur(26px) saturate(195%);
+  border-color: var(--glass-border) !important;
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    0 8px 32px -12px rgba(2, 6, 23, 0.25);
 }
 
 .dark .glassmorphism {
-  background: rgba(15, 23, 42, 0.85) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: var(--glass-header-bg) !important;
+  backdrop-filter: blur(28px) saturate(200%);
+  -webkit-backdrop-filter: blur(28px) saturate(200%);
+  box-shadow:
+    inset 0 1px 0 0 var(--glass-highlight),
+    0 10px 36px -12px rgba(2, 6, 23, 0.65);
 }
 
 /* Custom scrollbars */

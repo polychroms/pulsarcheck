@@ -192,10 +192,10 @@ export function AlternateSuggestions({
   return (
     <div
       ref={containerRef}
-      className="rounded-2xl border-2 theme-banner-box p-4 sm:p-5 shadow-sm space-y-3.5 relative"
+      className="rounded-3xl border theme-banner-box p-4 sm:p-5 space-y-3.5 relative"
     >
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-1 border-b border-indigo-200/50 dark:border-indigo-900/40">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-indigo-200/40 dark:border-white/10">
         <div className="flex items-center gap-2.5 flex-wrap">
           <div className="p-2 rounded-xl theme-gradient-logo text-white shadow-xs">
             <Sparkles className="w-4 h-4" />
@@ -234,7 +234,7 @@ export function AlternateSuggestions({
             <button
               type="button"
               onClick={() => setIsHeaderTldOpen((prev) => !prev)}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-white dark:bg-slate-900 border-2 border-indigo-300 dark:border-indigo-800 hover:border-indigo-500 text-slate-800 dark:text-slate-200 font-mono text-xs font-bold shadow-2xs transition-all"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl border liquid-pill hover:border-[var(--accent)] text-slate-800 dark:text-slate-100 font-mono text-xs font-bold transition-all"
               title="Change default TLD for all alternates"
             >
               <Globe className="w-3 h-3 text-indigo-500" />
@@ -243,7 +243,7 @@ export function AlternateSuggestions({
             </button>
 
             {isHeaderTldOpen && (
-              <div className="absolute right-0 top-full mt-1.5 z-50 min-w-[150px] max-h-64 overflow-y-auto rounded-xl border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl py-1.5 animate-fadeIn text-xs">
+              <div className="absolute right-0 top-full mt-1.5 z-50 min-w-[150px] max-h-64 overflow-y-auto rounded-2xl border liquid-glass-elevated py-1.5 animate-fadeIn text-xs">
                 <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 border-b border-slate-100 dark:border-slate-800">
                   Top TLDs
                 </div>
@@ -318,10 +318,10 @@ export function AlternateSuggestions({
               type="button"
               onClick={() => setModCategory(cat.id)}
               title={cat.description}
-              className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
+              className={`px-2.5 py-1 rounded-xl text-xs font-bold transition-all ${
                 modCategory === cat.id
-                  ? "bg-indigo-600 text-white shadow-2xs"
-                  : "bg-white/80 dark:bg-slate-900/80 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-400"
+                  ? "bg-indigo-600 text-white liquid-btn"
+                  : "liquid-pill text-slate-600 dark:text-slate-200 border hover:border-indigo-400"
               }`}
             >
               {label}
@@ -344,10 +344,10 @@ export function AlternateSuggestions({
             <div
               key={alt}
               onClick={() => onSelectSuggestion(alt)}
-              className={`group relative flex items-center gap-2 px-3 py-1.5 rounded-xl border-2 shadow-2xs hover:shadow-xs cursor-pointer transition-all duration-150 ${
+              className={`group relative flex items-center gap-2 px-3 py-1.5 rounded-2xl border cursor-pointer transition-all duration-150 ${
                 hasChecked && isAvail
-                  ? "bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400/90 dark:border-emerald-700/80 hover:border-emerald-500 text-slate-900 dark:text-white"
-                  : "bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-800 hover:border-indigo-500 dark:hover:border-indigo-400 text-slate-800 dark:text-slate-200"
+                  ? "bg-emerald-500/15 border-emerald-500/45 hover:border-emerald-400 text-slate-900 dark:text-white backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]"
+                  : "liquid-surface hover:border-indigo-400 text-slate-800 dark:text-slate-100"
               }`}
             >
               {/* Interactive TLD Button with Dropdown */}
@@ -381,7 +381,7 @@ export function AlternateSuggestions({
                 {isDropdownOpen && (
                   <div
                     onClick={(e) => e.stopPropagation()}
-                    className="absolute left-0 top-full mt-1.5 z-50 min-w-[145px] max-h-64 overflow-y-auto rounded-xl border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl py-1.5 animate-fadeIn text-xs"
+                    className="absolute left-0 top-full mt-1.5 z-50 min-w-[145px] max-h-64 overflow-y-auto rounded-2xl border liquid-glass-elevated py-1.5 animate-fadeIn text-xs"
                   >
                     <div className="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 border-b border-slate-100 dark:border-slate-800">
                       Top TLDs

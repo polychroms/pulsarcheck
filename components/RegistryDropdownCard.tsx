@@ -192,7 +192,7 @@ export function RegistryDropdownCard({
       : currentResult.status;
 
   return (
-    <div className="group relative flex flex-col justify-between rounded-2xl border-2 border-indigo-300 dark:border-indigo-800/80 hover:border-indigo-500 dark:hover:border-indigo-600 bg-white dark:bg-slate-900/90 p-4 sm:p-5 shadow-xs hover:shadow-md transition-all duration-200 ring-1 ring-indigo-500/10">
+    <div className="group relative flex flex-col justify-between rounded-3xl border liquid-glass-interactive p-4 sm:p-5 ring-1 ring-indigo-500/15">
       <div>
         {/* Top Dropdown Selector */}
         <div className="flex items-center justify-between gap-2 mb-3">
@@ -200,7 +200,7 @@ export function RegistryDropdownCard({
             <select
               value={selectedId}
               onChange={(e) => handleSelect(e.target.value)}
-              className="w-full pl-3 pr-8 py-1.5 rounded-xl border-2 border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-0 focus:border-indigo-500 cursor-pointer appearance-none transition-colors"
+              className="w-full pl-3 pr-8 py-1.5 rounded-xl border liquid-surface text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-0 focus:border-indigo-500 cursor-pointer appearance-none transition-colors"
             >
               {MORE_REGISTRIES.map((reg) => (
                 <option key={reg.id} value={reg.id}>
@@ -211,7 +211,7 @@ export function RegistryDropdownCard({
             <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
           </div>
 
-          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60 flex-shrink-0">
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-lg bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-400/30 flex-shrink-0">
             More
           </span>
         </div>
@@ -219,7 +219,7 @@ export function RegistryDropdownCard({
         {/* Selected Registry Header Row */}
         <div className="flex items-start justify-between gap-3 mb-2 pt-1">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-slate-100/90 dark:bg-slate-800/90 p-2 border border-slate-200/60 dark:border-slate-700/60 flex items-center justify-center flex-shrink-0 shadow-2xs">
+            <div className="w-10 h-10 rounded-2xl liquid-surface p-2 border flex items-center justify-center flex-shrink-0">
               <PlatformLogo platform={currentOption.id} className="w-5 h-5" />
             </div>
             <div className="min-w-0">

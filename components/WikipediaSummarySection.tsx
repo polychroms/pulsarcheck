@@ -94,7 +94,7 @@ export function WikipediaSummarySection({
 
       {/* Loading State */}
       {isLoading && !wikiData && (
-        <div className="p-8 sm:p-12 rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 shadow-xs flex flex-col items-center justify-center text-center space-y-4">
+        <div className="p-8 sm:p-12 rounded-3xl border liquid-glass flex flex-col items-center justify-center text-center space-y-4">
           <div className="w-12 h-12 rounded-2xl theme-ai-box flex items-center justify-center theme-ai-accent">
             <Loader2 className="w-6 h-6 animate-spin" />
           </div>
@@ -111,7 +111,7 @@ export function WikipediaSummarySection({
 
       {/* Mode 1: Wikipedia Page Found */}
       {(!isLoading || Boolean(wikiData)) && isWiki && wikiData && (
-        <div className="rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 shadow-xs overflow-hidden space-y-6 p-6 sm:p-8">
+        <div className="rounded-3xl border liquid-glass overflow-hidden space-y-6 p-6 sm:p-8">
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
             <div className="flex items-start gap-4">
               {wikiData.thumbnail ? (
@@ -237,7 +237,7 @@ export function WikipediaSummarySection({
 
       {/* Mode 2: No Wikipedia Article, BUT Active TLD Website(s) Found */}
       {(!isLoading || Boolean(wikiData)) && isWeb && activeSite && (
-        <div className="rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/90 shadow-xs overflow-hidden space-y-6 p-6 sm:p-8">
+        <div className="rounded-3xl border liquid-glass overflow-hidden space-y-6 p-6 sm:p-8">
           {/* Wikipedia Status Notice + Found Domain Announcement */}
           <div className="p-3.5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
             <div className="flex items-center gap-2 text-amber-800 dark:text-amber-300 font-medium">
@@ -543,7 +543,7 @@ export function WikipediaSummarySection({
 
       {/* Mode 3: Neither Wikipedia NOR any popular TLD website found */}
       {!isLoading && !isWiki && !isWeb && (
-        <div className="p-8 sm:p-10 rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900/80 shadow-xs space-y-5">
+        <div className="p-8 sm:p-10 rounded-3xl border liquid-glass space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex items-start sm:items-center gap-3.5">
               <div className="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 flex items-center justify-center text-slate-500 dark:text-slate-400 flex-shrink-0">

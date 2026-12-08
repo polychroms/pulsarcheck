@@ -266,12 +266,12 @@ function OffersContent() {
   return (
     <div className="min-h-screen flex flex-col justify-between">
       {/* Top Navbar */}
-      <header className="border-b border-slate-200/80 dark:border-slate-800/80 glassmorphism sticky top-0 z-40">
+      <header className="border-b glassmorphism sticky top-0 z-40 w-full overflow-x-clip">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href={backHref}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl border liquid-pill hover:border-[var(--accent)] text-slate-700 dark:text-slate-200 text-xs font-semibold transition-all"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>{t("backToChecker")}</span>
@@ -286,7 +286,7 @@ function OffersContent() {
               <span className="text-base font-extrabold theme-gradient-title">
                 PulsarCheck
               </span>
-              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-800/60">
+              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-400/30 backdrop-blur-md">
                 {t("registrarDeals")}
               </span>
             </div>
@@ -296,7 +296,7 @@ function OffersContent() {
             <a
               href="/brandpulse-architecture.svg"
               download="brandpulse-architecture.svg"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border-2 border-slate-300 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-slate-700 bg-white dark:bg-slate-900/90 text-slate-700 dark:text-slate-200 text-xs font-bold shadow-2xs hover:shadow-xs transition-all group"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl border liquid-pill hover:border-[var(--accent)] text-slate-700 dark:text-slate-200 text-xs font-bold transition-all group"
               title="Download System Architecture Scheme (SVG)"
             >
               <Download className="w-3.5 h-3.5 text-indigo-500 group-hover:scale-110 transition-transform" />
@@ -315,7 +315,7 @@ function OffersContent() {
       {/* Main Body */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8 flex-1 w-full">
         {/* Domain Banner */}
-        <section className="relative overflow-hidden rounded-3xl border-2 theme-banner-box p-6 sm:p-8 shadow-sm">
+        <section className="relative overflow-hidden rounded-3xl border theme-banner-box p-6 sm:p-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-3">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100/80 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800/60 text-xs font-bold">
@@ -427,7 +427,7 @@ function OffersContent() {
             </div>
 
             {/* Price Highlight Card */}
-            <div className="flex-shrink-0 p-5 rounded-2xl bg-white dark:bg-slate-900/90 border border-indigo-100 dark:border-slate-800 shadow-lg shadow-indigo-500/5 text-center min-w-[210px]">
+            <div className="flex-shrink-0 p-5 rounded-3xl border liquid-glass text-center min-w-[210px]">
               <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 {liveData?.isPremium ? t("premiumRate") : t("startingFrom")}
               </span>
@@ -451,7 +451,7 @@ function OffersContent() {
         </section>
 
         {/* Controls Bar: Sorting, Filters & Multi-Year Calculator */}
-        <section className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900/80 border-2 border-slate-300 dark:border-slate-800 shadow-xs space-y-4">
+        <section className="p-4 sm:p-5 rounded-3xl border liquid-glass space-y-4">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             {/* Sorting & Filters */}
             <div className="flex flex-wrap items-center gap-3">
@@ -556,10 +556,10 @@ function OffersContent() {
               return (
                 <div
                   key={offer.id}
-                  className={`relative flex flex-col justify-between rounded-3xl border-2 bg-white dark:bg-slate-900 p-6 transition-all duration-200 hover:shadow-lg ${
+                  className={`relative flex flex-col justify-between rounded-3xl border liquid-glass-interactive p-6 ${
                     index === 0
-                      ? "border-indigo-500 dark:border-indigo-500 shadow-md ring-1 ring-indigo-500/20"
-                      : "border-slate-300 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-slate-700 shadow-xs"
+                      ? "ring-2 ring-[var(--accent)] border-[var(--accent)]"
+                      : ""
                   }`}
                 >
                   <div>
@@ -724,7 +724,7 @@ function OffersContent() {
         )}
 
         {/* Informative Guidance */}
-        <section className="p-6 rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/40 space-y-3">
+        <section className="p-6 rounded-3xl border liquid-glass space-y-3">
           <div className="flex items-center gap-2 text-slate-900 dark:text-white font-bold text-sm">
             <Info className="w-4 h-4 text-indigo-500" />
             <span>{t("smartBuyingAdvice")}</span>
@@ -736,7 +736,7 @@ function OffersContent() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-200/80 dark:border-slate-800/80 py-6 mt-12 bg-white/50 dark:bg-slate-950/50 text-xs text-slate-500 dark:text-slate-400">
+      <footer className="border-t py-6 mt-12 glassmorphism text-xs text-slate-500 dark:text-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <span className="font-semibold text-slate-700 dark:text-slate-300">PulsarCheck</span>

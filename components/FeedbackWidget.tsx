@@ -594,7 +594,7 @@ export function FeedbackWidget() {
           type="button"
           onClick={captureScreenshot}
           disabled={isCapturing}
-          className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-bold text-xs sm:text-sm shadow-xl shadow-indigo-600/30 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all group border-2 border-indigo-400/40"
+          className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 liquid-btn backdrop-blur-xl text-white font-bold text-xs sm:text-sm hover:scale-105 active:scale-95 transition-all group border border-white/30"
           title="Send feedback or report a bug with a screenshot"
         >
           {isCapturing ? (
@@ -615,15 +615,15 @@ export function FeedbackWidget() {
       {isOpen && (
         <div
           id="feedback-modal-container"
-          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/80 backdrop-blur-sm animate-fadeIn overflow-y-auto"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/65 backdrop-blur-md animate-fadeIn overflow-y-auto"
           onClick={() => !isSending && setIsOpen(false)}
         >
           <div
-            className="relative w-full max-w-4xl max-h-[94vh] rounded-3xl border-2 border-slate-300 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xl flex flex-col overflow-hidden my-auto"
+            className="relative w-full max-w-4xl max-h-[94vh] rounded-3xl border liquid-glass-elevated flex flex-col overflow-hidden my-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-950/40">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200/40 dark:border-white/10">
               <div className="flex items-center gap-2.5">
                 <div className="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200 dark:border-indigo-800 flex items-center justify-center text-indigo-600 dark:text-indigo-400 shadow-2xs">
                   <Sparkles className="w-5 h-5" />
