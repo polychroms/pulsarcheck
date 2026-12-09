@@ -813,7 +813,7 @@ export function StatsOverview({
           {/* Live Result & Health Pill - Expands to Fill Center with No Gaps */}
           <div className="flex-1 min-w-[240px] flex items-center justify-center">
             <div className="w-full justify-center inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl liquid-surface border text-xs font-semibold text-slate-700 dark:text-slate-200">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0" />
+              <span className="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0" />
               <span><strong className="text-emerald-600 dark:text-emerald-400 font-bold">{availableCount} {t("statusAvailable")}</strong> ({t("readyToClaim")})</span>
               <span className="text-slate-300 dark:text-slate-700">•</span>
               <span className="text-slate-500 dark:text-slate-400">{takenCount} {t("statusTaken")}</span>

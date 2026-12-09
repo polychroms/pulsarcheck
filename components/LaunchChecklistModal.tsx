@@ -171,11 +171,11 @@ export function LaunchChecklistModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex flex-col justify-end sm:justify-center sm:items-center p-0 sm:p-6 bg-slate-950/60 backdrop-blur-md animate-fadeIn"
+      className="fixed inset-0 z-50 flex flex-col justify-end sm:justify-center sm:items-center p-0 sm:p-6 bg-slate-950/70 animate-fadeIn"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-3xl rounded-t-3xl sm:rounded-3xl border liquid-glass-elevated p-4 sm:p-7 space-y-4 sm:space-y-6 max-h-[92vh] overflow-y-auto modal-sheet"
+        className="relative w-full max-w-3xl rounded-t-3xl sm:rounded-3xl border liquid-glass-modal p-4 sm:p-7 space-y-4 sm:space-y-6 max-h-[92vh] overflow-y-auto modal-sheet"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="sm:hidden w-10 h-1 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto -mt-1 mb-2 flex-shrink-0" />

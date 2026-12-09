@@ -331,7 +331,7 @@ export function WikipediaSummarySection({
                   title={`Open https://${activeSite.domain}`}
                 >
                   <Radio
-                    className={`w-3 h-3 animate-pulse ${
+                    className={`w-3 h-3 ${
                       activeSite.isUnknown ? "text-rose-500" : "text-emerald-500"
                     }`}
                   />

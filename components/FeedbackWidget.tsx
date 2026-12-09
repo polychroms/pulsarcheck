@@ -594,7 +594,7 @@ export function FeedbackWidget() {
           type="button"
           onClick={captureScreenshot}
           disabled={isCapturing}
-          className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 liquid-btn backdrop-blur-xl text-white font-bold text-xs sm:text-sm hover:scale-105 active:scale-95 transition-all group border border-white/30"
+          className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 liquid-btn text-white font-bold text-xs sm:text-sm hover:scale-105 active:scale-95 transition-all group border border-white/30"
           title="Send feedback or report a bug with a screenshot"
         >
           {isCapturing ? (
@@ -615,11 +615,11 @@ export function FeedbackWidget() {
       {isOpen && (
         <div
           id="feedback-modal-container"
-          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/65 backdrop-blur-md animate-fadeIn overflow-y-auto"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/70 animate-fadeIn overflow-y-auto"
           onClick={() => !isSending && setIsOpen(false)}
         >
           <div
-            className="relative w-full max-w-4xl max-h-[94vh] rounded-3xl border liquid-glass-elevated flex flex-col overflow-hidden my-auto"
+            className="relative w-full max-w-4xl max-h-[94vh] rounded-3xl border liquid-glass-modal flex flex-col overflow-hidden my-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
