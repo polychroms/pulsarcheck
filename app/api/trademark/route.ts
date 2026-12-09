@@ -380,8 +380,11 @@ export async function GET(request: NextRequest) {
     return titleFirst === clean.replace(/[^a-z0-9]/g, "");
   });
 
+  const corporateDirectoryLabel = getCorporateDirectoryLabel(lang);
   const activeCompanyConflict = uniqueConflicts.find(
-    (c) => c.source.includes("Commercial Entity") || c.companyInfo?.legalName
+    (c) =>
+      (c.type === "Corporate Entity" && c.source !== corporateDirectoryLabel) ||
+      Boolean(c.companyInfo?.legalName)
   );
 
   let riskLevel: "High" | "Medium" | "Low" = "Low";

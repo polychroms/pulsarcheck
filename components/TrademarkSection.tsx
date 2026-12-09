@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { TrademarkCheckResult, TrademarkConflictItem } from "@/lib/types";
+import { extractOperatingDomain } from "@/lib/trademarkDomain";
 import { useLanguage } from "@/lib/i18n";
 import {
   Scale,
@@ -59,13 +60,11 @@ export function TrademarkSection({
   const getConflictDescription = (item: TrademarkConflictItem) => {
     const desc = item.description || "";
     if (desc.includes("Potential Class 35/42 business name conflict") || desc.includes("Active commercial entity operating at")) {
-      const match = desc.match(/operating at\s+([^\s.]+[\.[^\s.]+]+)/i);
-      const dom = match ? match[1].replace(/[.,]+$/, "") : item.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+      const dom = extractOperatingDomain(desc, item.url);
       return t("descPotentialClassConflict").replace("{domain}", dom);
     }
     if (desc.includes("Active commercial business operating on")) {
-      const match = desc.match(/operating on\s+([^\s.]+[\.[^\s.]+]+)/i);
-      const dom = match ? match[1].replace(/[.,]+$/, "") : item.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+      const dom = extractOperatingDomain(desc, item.url);
       return t("descActiveCommercialOperating").replace("{domain}", dom);
     }
     return desc;
@@ -75,9 +74,9 @@ export function TrademarkSection({
     if (!summary) return "";
     if (summary.includes("Active commercial business") && summary.includes("is actively operating on")) {
       const nameMatch = summary.match(/Active commercial business "([^"]+)"/i);
-      const domMatch = summary.match(/operating on\s+([^\s.]+[\.[^\s.]+]+)/i);
       const compName = nameMatch ? nameMatch[1] : name;
-      const dom = domMatch ? domMatch[1].replace(/[.,]+$/, "") : `${name.toLowerCase()}.com`;
+      const activeConflict = trademarkData?.conflicts.find((c) => c.type === "Corporate Entity");
+      const dom = extractOperatingDomain(summary, activeConflict?.url) || name.toLowerCase();
       return t("riskActiveBusinessOperating")
         .replace("{name}", compName)
         .replace("{domain}", dom);
